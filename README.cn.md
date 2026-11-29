@@ -58,12 +58,12 @@ x install kaskade
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 12 | 1 | 0 | 0 | 11 |
-| last60d | 2026-09-29 | 2 | 60 | 1 | 8 | 4 | 58 |
-| 90d | 2026-08-30 | 6 | 110 | 1 | 34 | 6 | 113 |
-| last180d | 2026-06-01 | 6 | 136 | 1 | 40 | 6 | 146 |
-| 360d | 2025-12-03 | 7 | 137 | 1 | 41 | 6 | 149 |
-| last720d | 2024-12-08 | 14 | 141 | 1 | 46 | 6 | 184 |
+| 30d | 2026-10-30 | 1 | 10 | 1 | 0 | 0 | 5 |
+| last60d | 2026-09-30 | 2 | 55 | 1 | 8 | 4 | 54 |
+| 90d | 2026-08-31 | 6 | 108 | 1 | 34 | 6 | 89 |
+| last180d | 2026-06-02 | 6 | 136 | 1 | 40 | 6 | 146 |
+| 360d | 2025-12-04 | 7 | 137 | 1 | 41 | 6 | 149 |
+| last720d | 2024-12-09 | 14 | 141 | 1 | 46 | 6 | 184 |
 
 ## Release 资产
 
@@ -71,6 +71,14 @@ x install kaskade
 |------|-----:|----------|
 | [kaskade-6.0.0-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0-py3-none-any.whl) | 143.7 KiB | `other` |
 | [kaskade-6.0.0.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0.tar.gz) | 687.9 KiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kaskade) 上共有 **4** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `6.0.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -81,4 +89,4 @@ kaskade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T07:51:28Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T07:24:41Z._
