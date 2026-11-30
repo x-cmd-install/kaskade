@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 10 | 1 | 0 | 0 | 5 |
-| last60d | 2026-09-30 | 2 | 55 | 1 | 8 | 4 | 54 |
-| 90d | 2026-08-31 | 6 | 108 | 1 | 34 | 6 | 89 |
-| last180d | 2026-06-02 | 6 | 136 | 1 | 40 | 6 | 146 |
-| 360d | 2025-12-04 | 7 | 137 | 1 | 41 | 6 | 149 |
-| last720d | 2024-12-09 | 14 | 141 | 1 | 46 | 6 | 184 |
+| 30d | 2026-10-31 | 1 | 9 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-01 | 2 | 55 | 1 | 8 | 4 | 54 |
+| 90d | 2026-09-01 | 6 | 103 | 1 | 34 | 6 | 89 |
+| last180d | 2026-06-03 | 6 | 136 | 1 | 40 | 6 | 146 |
+| 360d | 2025-12-05 | 7 | 137 | 1 | 41 | 6 | 149 |
+| last720d | 2024-12-10 | 14 | 141 | 1 | 46 | 6 | 184 |
 
 ## Release assets
 
@@ -71,14 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [kaskade-6.0.0-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0-py3-none-any.whl) | 143.7 KiB | `other` |
 | [kaskade-6.0.0.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0.tar.gz) | 687.9 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/kaskade). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `6.0.0` | ✅ latest |
 
 ## Improve this data
 
@@ -89,4 +81,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:24:40Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:46:21Z._
