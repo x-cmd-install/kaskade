@@ -26,11 +26,11 @@ Total: **31,160** lines of code across **137** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.9 / 10**
+Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/26 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/25 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.0.0` (2026-11-24)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 146 · **Open PRs**: 1 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 652
+- **Releases**: 49 · **Merged PRs**: 147 · **Open PRs**: 0 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 653
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 9 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-01 | 2 | 55 | 1 | 8 | 4 | 54 |
-| 90d | 2026-09-01 | 6 | 103 | 1 | 34 | 6 | 89 |
-| last180d | 2026-06-03 | 6 | 136 | 1 | 40 | 6 | 146 |
-| 360d | 2025-12-05 | 7 | 137 | 1 | 41 | 6 | 149 |
-| last720d | 2024-12-10 | 14 | 141 | 1 | 46 | 6 | 184 |
+| 30d | 2026-11-01 | 1 | 10 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-02 | 2 | 56 | 0 | 8 | 4 | 55 |
+| 90d | 2026-09-02 | 6 | 97 | 0 | 34 | 6 | 90 |
+| last180d | 2026-06-04 | 6 | 137 | 0 | 40 | 6 | 147 |
+| 360d | 2025-12-06 | 7 | 138 | 0 | 41 | 6 | 150 |
+| last720d | 2024-12-11 | 14 | 142 | 0 | 46 | 6 | 185 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:46:21Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:10:23Z._

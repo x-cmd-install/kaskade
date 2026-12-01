@@ -26,11 +26,11 @@ x install kaskade
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.9 / 10**
+总评分: **6 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/26 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/25 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -43,7 +43,7 @@ x install kaskade
 ## 发布
 
 - **最新版本**: `v6.0.0` (2026-11-24)
-- **最近提交**: 2026-11-26
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 2 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install kaskade
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 146 · **开放 PR**: 1 · **已关闭 issue**: 88 · **开放 issue**: 7 · **提交数**: 652
+- **发布数**: 49 · **已合并 PR**: 147 · **开放 PR**: 0 · **已关闭 issue**: 88 · **开放 issue**: 7 · **提交数**: 653
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 9 | 1 | 0 | 0 | 5 |
-| last60d | 2026-10-01 | 2 | 55 | 1 | 8 | 4 | 54 |
-| 90d | 2026-09-01 | 6 | 103 | 1 | 34 | 6 | 89 |
-| last180d | 2026-06-03 | 6 | 136 | 1 | 40 | 6 | 146 |
-| 360d | 2025-12-05 | 7 | 137 | 1 | 41 | 6 | 149 |
-| last720d | 2024-12-10 | 14 | 141 | 1 | 46 | 6 | 184 |
+| 30d | 2026-11-01 | 1 | 10 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-02 | 2 | 56 | 0 | 8 | 4 | 55 |
+| 90d | 2026-09-02 | 6 | 97 | 0 | 34 | 6 | 90 |
+| last180d | 2026-06-04 | 6 | 137 | 0 | 40 | 6 | 147 |
+| 360d | 2025-12-06 | 7 | 138 | 0 | 41 | 6 | 150 |
+| last720d | 2024-12-11 | 14 | 142 | 0 | 46 | 6 | 185 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ kaskade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:46:22Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:10:24Z._
