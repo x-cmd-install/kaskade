@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 147114,
       "digest": "sha256:835cd16cb07fe87a4144c394da30afa709d3267db57c4cb5834c65161f03f94c",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-24T18:05:13Z",
       "updated_at": "2026-11-24T18:05:13Z",
       "browser_download_url": "https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 704434,
       "digest": "sha256:24fba9021f398e92f15ea2d3f71b9988cc47e82b9287abe5953b242a789df4aa",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-24T18:05:13Z",
       "updated_at": "2026-11-24T18:05:14Z",
       "browser_download_url": "https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0.tar.gz"
