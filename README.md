@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,045 · **Forks**: 22 · **Open issues**: 95 · **Contributors**: 3
+- **Stars**: 1,044 · **Forks**: 21 · **Open issues**: 95 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 10 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-02 | 2 | 56 | 0 | 8 | 4 | 55 |
-| 90d | 2026-09-02 | 6 | 97 | 0 | 34 | 6 | 90 |
-| last180d | 2026-06-04 | 6 | 137 | 0 | 40 | 6 | 147 |
-| 360d | 2025-12-06 | 7 | 138 | 0 | 41 | 6 | 150 |
-| last720d | 2024-12-11 | 14 | 142 | 0 | 46 | 6 | 185 |
+| 30d | 2026-11-02 | 1 | 10 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-03 | 2 | 56 | 0 | 8 | 4 | 55 |
+| 90d | 2026-09-03 | 6 | 95 | 0 | 31 | 5 | 90 |
+| last180d | 2026-06-05 | 6 | 137 | 0 | 40 | 6 | 147 |
+| 360d | 2025-12-07 | 7 | 138 | 0 | 41 | 6 | 150 |
+| last720d | 2024-12-12 | 14 | 142 | 0 | 46 | 6 | 185 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:10:23Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:50:49Z._
