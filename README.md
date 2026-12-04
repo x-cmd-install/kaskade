@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.0.0` (2026-11-24)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-03
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 147 · **Open PRs**: 0 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 653
+- **Releases**: 49 · **Merged PRs**: 148 · **Open PRs**: 0 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 654
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 10 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-03 | 2 | 56 | 0 | 8 | 4 | 55 |
-| 90d | 2026-09-03 | 6 | 95 | 0 | 31 | 5 | 90 |
-| last180d | 2026-06-05 | 6 | 137 | 0 | 40 | 6 | 147 |
-| 360d | 2025-12-07 | 7 | 138 | 0 | 41 | 6 | 150 |
-| last720d | 2024-12-12 | 14 | 142 | 0 | 46 | 6 | 185 |
+| 30d | 2026-11-04 | 1 | 7 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 2 | 57 | 0 | 8 | 4 | 0 |
+| 90d | 2026-09-05 | 6 | 91 | 0 | 31 | 5 | 0 |
+| last180d | 2026-06-07 | 6 | 138 | 0 | 40 | 6 | 0 |
+| 360d | 2025-12-09 | 7 | 139 | 0 | 41 | 6 | 0 |
+| last720d | 2024-12-14 | 14 | 143 | 0 | 46 | 6 | 186 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:50:49Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:45:17Z._
