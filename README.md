@@ -48,12 +48,12 @@ Total: **31,160** lines of code across **137** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 6 | 2 | 0 | 0 | 6 |
-| last60d | 2026-10-13 | 2 | 33 | 2 | 3 | 3 | 33 |
-| 90d | 2026-09-13 | 5 | 87 | 2 | 29 | 5 | 86 |
-| last180d | 2026-06-15 | 6 | 138 | 2 | 40 | 6 | 148 |
-| 360d | 2025-12-17 | 7 | 139 | 2 | 41 | 6 | 151 |
-| last720d | 2024-12-22 | 14 | 143 | 2 | 46 | 6 | 186 |
+| 30d | 2026-11-13 | 1 | 5 | 2 | 0 | 0 | 6 |
+| last60d | 2026-10-14 | 2 | 33 | 2 | 3 | 3 | 30 |
+| 90d | 2026-09-14 | 5 | 86 | 2 | 29 | 5 | 86 |
+| last180d | 2026-06-16 | 6 | 138 | 2 | 40 | 6 | 148 |
+| 360d | 2025-12-18 | 7 | 139 | 2 | 41 | 6 | 151 |
+| last720d | 2024-12-23 | 14 | 143 | 2 | 46 | 6 | 186 |
 
 ## Release assets
 
@@ -61,14 +61,6 @@ Total: **31,160** lines of code across **137** files in the top 5 languages.
 |-------|-----:|--------|
 | [kaskade-6.0.0-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0-py3-none-any.whl) | 143.7 KiB | `other` |
 | [kaskade-6.0.0.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0.tar.gz) | 687.9 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/kaskade). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `6.0.0` | ✅ latest |
 
 ## Improve this data
 
@@ -79,4 +71,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:53:05Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:33:21Z._
