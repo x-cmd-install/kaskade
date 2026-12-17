@@ -14,15 +14,15 @@ x install kaskade
 
 ## Code insight
 
-Total: **31,160** lines of code across **137** files in the top 5 languages.
+Total: **31,287** lines of code across **137** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 27,059 | 66 | 4,281 | 112 |
-| Css | 1,265 | 22 | 228 | 3 |
+| Python | 27,115 | 66 | 4,295 | 112 |
+| Css | 1,313 | 23 | 238 | 3 |
 | Svg | 998 | 2 | 44 | 9 |
 | Json | 918 | 0 | 0 | 11 |
-| JavaScript | 292 | 16 | 27 | 2 |
+| JavaScript | 310 | 18 | 28 | 2 |
 
 ## Source
 
@@ -32,8 +32,8 @@ Total: **31,160** lines of code across **137** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v6.0.0` (2026-11-24)
-- **Last commit**: 2026-12-03
+- **Latest**: `v6.0.1` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 2
 
 ## Popularity
@@ -42,25 +42,25 @@ Total: **31,160** lines of code across **137** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 148 · **Open PRs**: 2 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 654
+- **Releases**: 50 · **Merged PRs**: 152 · **Open PRs**: 0 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 658
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 5 | 2 | 0 | 0 | 6 |
-| last60d | 2026-10-17 | 2 | 32 | 2 | 3 | 3 | 30 |
-| 90d | 2026-09-17 | 5 | 86 | 2 | 29 | 5 | 86 |
-| last180d | 2026-06-19 | 6 | 138 | 2 | 40 | 6 | 148 |
-| 360d | 2025-12-21 | 7 | 139 | 2 | 41 | 6 | 151 |
-| last720d | 2024-12-26 | 14 | 142 | 2 | 46 | 6 | 186 |
+| 30d | 2026-11-17 | 2 | 9 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-18 | 3 | 36 | 0 | 3 | 3 | 34 |
+| 90d | 2026-09-18 | 6 | 88 | 0 | 29 | 5 | 90 |
+| last180d | 2026-06-20 | 7 | 142 | 0 | 40 | 6 | 152 |
+| 360d | 2025-12-22 | 8 | 143 | 0 | 41 | 6 | 155 |
+| last720d | 2024-12-27 | 14 | 146 | 0 | 46 | 6 | 183 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [kaskade-6.0.0-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0-py3-none-any.whl) | 143.7 KiB | `other` |
-| [kaskade-6.0.0.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.0/kaskade-6.0.0.tar.gz) | 687.9 KiB | `native/unknown` |
+| [kaskade-6.0.1-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1-py3-none-any.whl) | 143.9 KiB | `other` |
+| [kaskade-6.0.1.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1.tar.gz) | 689.7 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:41:46Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:49:40Z._
