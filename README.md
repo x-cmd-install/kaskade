@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 9 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-19 | 3 | 36 | 0 | 3 | 3 | 34 |
-| 90d | 2026-09-19 | 6 | 88 | 0 | 29 | 5 | 90 |
-| last180d | 2026-06-21 | 7 | 142 | 0 | 40 | 6 | 152 |
-| 360d | 2025-12-23 | 8 | 143 | 0 | 41 | 6 | 155 |
-| last720d | 2024-12-28 | 14 | 146 | 0 | 46 | 6 | 183 |
+| 30d | 2026-11-19 | 2 | 9 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-20 | 3 | 34 | 0 | 3 | 3 | 34 |
+| 90d | 2026-09-20 | 6 | 88 | 0 | 29 | 5 | 90 |
+| last180d | 2026-06-22 | 7 | 142 | 0 | 40 | 6 | 152 |
+| 360d | 2025-12-24 | 8 | 143 | 0 | 41 | 6 | 155 |
+| last720d | 2024-12-29 | 14 | 146 | 0 | 46 | 6 | 183 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:15:49Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:04:49Z._
