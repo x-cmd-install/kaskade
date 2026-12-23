@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 9 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-23 | 2 | 30 | 0 | 3 | 3 | 18 |
-| 90d | 2026-09-23 | 5 | 87 | 0 | 29 | 5 | 69 |
-| last180d | 2026-06-25 | 7 | 142 | 0 | 40 | 6 | 152 |
-| 360d | 2025-12-27 | 8 | 143 | 0 | 41 | 6 | 155 |
-| last720d | 2025-01-01 | 14 | 146 | 0 | 46 | 6 | 183 |
+| 30d | 2026-11-23 | 2 | 9 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-24 | 2 | 30 | 0 | 3 | 3 | 18 |
+| 90d | 2026-09-24 | 5 | 87 | 0 | 29 | 5 | 69 |
+| last180d | 2026-06-26 | 7 | 142 | 0 | 40 | 6 | 152 |
+| 360d | 2025-12-28 | 8 | 143 | 0 | 41 | 6 | 155 |
+| last720d | 2025-01-02 | 14 | 146 | 0 | 46 | 6 | 183 |
 
 ## Release assets
 
@@ -71,14 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [kaskade-6.0.1-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1-py3-none-any.whl) | 143.9 KiB | `other` |
 | [kaskade-6.0.1.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1.tar.gz) | 689.7 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/kaskade). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `6.0.1` | ✅ latest |
 
 ## Improve this data
 
@@ -89,4 +81,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:44:08Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:29Z._
