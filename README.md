@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 5 | 2 | 0 | 0 | 6 |
-| last60d | 2026-10-28 | 2 | 18 | 2 | 0 | 0 | 18 |
-| 90d | 2026-09-28 | 4 | 66 | 2 | 8 | 4 | 69 |
-| last180d | 2026-06-30 | 7 | 142 | 2 | 39 | 6 | 152 |
-| 360d | 2026-01-01 | 8 | 143 | 2 | 41 | 6 | 155 |
-| last720d | 2025-01-06 | 14 | 146 | 2 | 46 | 6 | 183 |
+| 30d | 2026-11-28 | 1 | 5 | 2 | 0 | 0 | 4 |
+| last60d | 2026-10-29 | 2 | 18 | 2 | 0 | 0 | 15 |
+| 90d | 2026-09-29 | 3 | 66 | 2 | 8 | 4 | 61 |
+| last180d | 2026-07-01 | 7 | 142 | 2 | 39 | 6 | 152 |
+| 360d | 2026-01-02 | 8 | 143 | 2 | 41 | 6 | 155 |
+| last720d | 2025-01-07 | 14 | 146 | 2 | 45 | 6 | 183 |
 
 ## Release assets
 
@@ -71,6 +71,14 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [kaskade-6.0.1-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1-py3-none-any.whl) | 143.9 KiB | `other` |
 | [kaskade-6.0.1.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1.tar.gz) | 689.7 KiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/kaskade). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `6.0.1` | ✅ latest |
 
 ## Improve this data
 
@@ -81,4 +89,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:40:31Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:18:06Z._
