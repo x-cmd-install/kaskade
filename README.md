@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v6.0.1` (2026-12-16)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-28
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 152 · **Open PRs**: 2 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 658
+- **Releases**: 50 · **Merged PRs**: 153 · **Open PRs**: 1 · **Closed issues**: 88 · **Open issues**: 7 · **Commits**: 659
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 5 | 2 | 0 | 0 | 4 |
-| last60d | 2026-10-29 | 2 | 18 | 2 | 0 | 0 | 15 |
-| 90d | 2026-09-29 | 3 | 66 | 2 | 8 | 4 | 61 |
-| last180d | 2026-07-01 | 7 | 142 | 2 | 39 | 6 | 152 |
-| 360d | 2026-01-02 | 8 | 143 | 2 | 41 | 6 | 155 |
-| last720d | 2025-01-07 | 14 | 146 | 2 | 45 | 6 | 183 |
+| 30d | 2026-11-29 | 1 | 6 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-30 | 2 | 17 | 1 | 0 | 0 | 16 |
+| 90d | 2026-09-30 | 3 | 62 | 1 | 8 | 4 | 62 |
+| last180d | 2026-07-02 | 7 | 143 | 1 | 39 | 6 | 153 |
+| 360d | 2026-01-03 | 8 | 144 | 1 | 41 | 6 | 156 |
+| last720d | 2025-01-08 | 14 | 147 | 1 | 45 | 6 | 184 |
 
 ## Release assets
 
@@ -71,14 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [kaskade-6.0.1-py3-none-any.whl](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1-py3-none-any.whl) | 143.9 KiB | `other` |
 | [kaskade-6.0.1.tar.gz](https://github.com/sauljabin/kaskade/releases/download/v6.0.1/kaskade-6.0.1.tar.gz) | 689.7 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/kaskade). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `6.0.1` | ✅ latest |
 
 ## Improve this data
 
@@ -89,4 +81,4 @@ Install metadata for kaskade lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:18:06Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:13:32Z._
